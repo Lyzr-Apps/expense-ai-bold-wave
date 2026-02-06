@@ -1,0 +1,58 @@
+{
+  "agent_name": "Expense Intelligence Agent",
+  "agent_id": "6985c2f185ec6e96582ac311",
+  "agent_purpose": "expense_analysis",
+  "description": "Processes receipt images via OCR to extract merchant, amount, date; auto-categorizes expenses into predefined categories; analyzes spending patterns to detect anomalies",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "merchant": "string",
+      "amount": "number",
+      "date": "string",
+      "category": "string",
+      "anomaly_detected": "boolean",
+      "anomaly_reason": "null",
+      "confidence_score": "number"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "merchant": "Amazon Prime",
+      "amount": 14.99,
+      "date": "2026-02-01",
+      "category": "Entertainment",
+      "anomaly_detected": false,
+      "anomaly_reason": null,
+      "confidence_score": 0.9
+    },
+    "metadata": {
+      "agent_name": "Expense Intelligence Agent",
+      "timestamp": "2023-11-02T14:30:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T10:32:23.448893",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "merchant": "Amazon Prime",
+      "amount": 14.99,
+      "date": "2026-02-01",
+      "category": "Entertainment",
+      "anomaly_detected": false,
+      "anomaly_reason": null,
+      "confidence_score": 0.9
+    },
+    "metadata": {
+      "agent_name": "Expense Intelligence Agent",
+      "timestamp": "2023-11-02T14:30:00Z"
+    }
+  },
+  "test_passed": true
+}

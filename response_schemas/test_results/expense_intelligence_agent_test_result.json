@@ -1,0 +1,26 @@
+{
+  "agent_name": "Expense Intelligence Agent",
+  "agent_id": "6985c2f185ec6e96582ac311",
+  "test_message": "Categorize expense: Amazon Prime monthly subscription, $14.99, 2026-02-01",
+  "expected_purpose": "expense_analysis",
+  "timestamp": "2026-02-06T10:32:23.448387",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "merchant": "Amazon Prime",
+      "amount": 14.99,
+      "date": "2026-02-01",
+      "category": "Entertainment",
+      "anomaly_detected": false,
+      "anomaly_reason": null,
+      "confidence_score": 0.9
+    },
+    "metadata": {
+      "agent_name": "Expense Intelligence Agent",
+      "timestamp": "2023-11-02T14:30:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"merchant\": \"Amazon Prime\",\n    \"amount\": 14.99,\n    \"date\": \"2026-02-01\",\n    \"category\": \"Entertainment\",\n    \"anomaly_detected\": false,\n    \"anomaly_reason\": null,\n    \"confidence_score\": 0.9\n  },\n  \"metadata\": {\n    \"agent_name\": \"Expense Intelligence Agent\",\n    \"timestamp\": \"2023-11-02T14:30:00Z\"\n  }\n}"
+}

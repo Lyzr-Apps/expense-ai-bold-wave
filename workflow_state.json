@@ -1,0 +1,14 @@
+{
+  "workflow_type": "single_agent",
+  "agents": [
+    {
+      "name": "Expense Intelligence Agent",
+      "agent_id": "6985c2f185ec6e96582ac311",
+      "node_id": "expense_intelligence_agent",
+      "purpose": "expense_analysis",
+      "schema_file": "expense_intelligence_agent_response.json"
+    }
+  ],
+  "created_at": "2026-02-06T00:00:00Z",
+  "status": "complete"
+}
